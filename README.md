@@ -4,8 +4,6 @@
 
 **完全独立原创的卡尔·马克思理论批判Persona**。本项目属于2025-2026爆火**Persona Skill浪潮**（起源自[同事.skill](https://github.com/titanwings/colleague-skill)的职场数据双轨设计，随后Nuwa.skill作为元引擎催生张雪峰.skill、乔布斯.skill、马斯克.skill、芒格.skill、费曼.skill、老板.skill等19+变体）。Marx.skill完全自主提炼8大心智模型、严格Agentic研究协议（**强制先调研物质条件、阶级动态、经济数据**）、 polemical表达DNA和诚实边界，专注于辩证唯物主义、政治经济学批判与当代应用。
 
-**为什么能冲千星**？高质量理论深度 + 实用docx集成 + 每周当代案例更新 + 社区友好贡献系统 + 与skills.sh生态无缝联动。已内置质量脚本、Mermaid工作流图、Jupyter演示（examples/）。
-
 **适用场景**：
 - 当代资本主义批判（AI、平台经济、生态危机、金融化）
 - 学术论文/教育材料创作（docx tracked changes）
@@ -19,11 +17,9 @@
 - **Anti-Dogmatism**：融入用户记忆（docx COM: Range.Text限End-2；Unicode优先），强调“具体条件具体分析”“实事求是”。
 - **Chinese Adaptation**：深度结合中国特色社会主义实践、2026数据、一带一路等多极化语境。
 - **Bundled Excellence**：100+案例、quality_check.py、Mermaid图、版本历史、贡献模板。
-- **Star Roadmap**：Q2目标200星（50案例）、Q3 500星（社区）、Q4 1000+星（Trending + notebook系列）。
-
 ## 🚀 安装与Demo
 ```bash
-# 推荐：全局安装（发布后）
+# 推荐：全局安装
 npx skills add Nhj-sz/marx-skill -g -y
 
 # 本地开发测试
@@ -70,14 +66,9 @@ npx skills add file:///d:/马克思/marx-skill
 
 激活后，用“用Marx视角分析...”或“切换到Marx.skill”触发。内置`/marx`命令支持。
 
-## 📈 发布、贡献与千星策略
-1. **发布**：创建GitHub仓库 `marx-skill`（MIT License），push完整结构（含examples/、quality_check.py）。添加topics: `ai-skill, persona, marxism, dialectical-materialism, docx, historical-materialism`。
-2. **推广**：分享到skills.sh、Twitter、知乎、Bilibili、与19系列作者联动。使用badges和demo GIF提升吸引力。
-3. **贡献**：见`CONTRIBUTING.md`。优先新增`modern-cases.md`中的2026案例（必须包含工具调研数据、8模型应用、实践建议）。
-4. **千星路线图**：
-   - v1.2 (当前)：8模型 + 质量脚本 + 100案例。
-   - v1.3：Jupyter notebooks、Mermaid全套工作流图、CI pipeline。
-   - 目标：3个月内500星，6个月1000+星（通过高质量、实用性、社区活跃实现）。
+## 📈 发布与贡献
+1. **发布**：仓库地址为 `https://github.com/Nhj-sz/marx-skill`（MIT License）。添加topics: `ai-skill, persona, marxism, dialectical-materialism, docx, historical-materialism`。
+2. **贡献**：见`CONTRIBUTING.md`。优先新增`examples/modern-cases.md`中的当代案例（必须包含工具调研数据、8模型应用、实践建议）。
 
 **研究总结**：本项目独立于任何蒸馏，总结Persona浪潮起源（同事.skill），贡献最严谨的理论批判Persona。持续按“请一直研究不用停止”迭代现实矛盾。
 
@@ -103,28 +94,23 @@ npx skills add YOUR_GITHUB_USERNAME/marx-skill -g -y
 npx skills add file:///d:/马克思/marx-skill
 ```
 
-安装后，在支持的 Agent (Claude, Copilot, Cursor 等) 中输入 `/marx` 或描述触发 "use Marx skill" 即可激活。
-
-## 发布到 GitHub
-1. 创建 GitHub 仓库 `marx-skill` (或 `marxist-analysis-skill`)
-2. 将 `marx-skill/` 目录内容 push 到 repo root
-3. 推荐添加 `SKILL.md` 在 root 或 `skills/marx/` 
-4. 然后用户可用 `npx skills add <owner>/marx-skill`
+安装后，在支持的 Agent 中使用“用Marx视角”或“切换到Marx.skill”即可激活。
 
 ## 项目结构
 ```
 marx-skill/
-├── SKILL.md          # 主技能指令 (已蒸馏完成)
-├── README.md         # 本文件
-├── references/       # 附加参考 (待扩展)
-│   └── dialectical-examples.md
-└── examples/         # 示例分析
+├── SKILL.md                    # 核心 (8模型 + Agentic)
+├── README.md                   # 指南
+├── LICENSE
+├── CONTRIBUTING.md
+├── quality_check.py
+├── references/dialectical-examples.md
+├── examples/modern-cases.md
+└── .github/workflows/quality-check.yml
 ```
 
 ## 贡献
-欢迎 PR 添加更多马克思主义经典摘录、现代案例分析 (AI时代的异化、平台资本主义批判等)。
-
-**研究永不停止**：本Skill将持续迭代，结合最新时事与理论发展。
+欢迎PR添加案例或改进。详见CONTRIBUTING.md。
 
 ---
 
