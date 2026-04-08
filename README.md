@@ -1,11 +1,15 @@
-# Marx.skill
+# 马克思.skill
 
-卡尔·马克思人格与思维操作系统（Persona Skill）。
+当前展示：中文 | English: [README_EN.md](README_EN.md)
 
 [![GitHub stars](https://img.shields.io/github/stars/Nhj-sz/marx-skill?style=social)](https://github.com/Nhj-sz/marx-skill)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Quality Check](https://github.com/Nhj-sz/marx-skill/actions/workflows/quality-check.yml/badge.svg)](https://github.com/Nhj-sz/marx-skill/actions/workflows/quality-check.yml)
 [![skills.sh](https://img.shields.io/badge/skills.sh-compatible-brightgreen)](https://skills.sh)
+
+卡尔·马克思人格与思维操作系统（Persona Skill）。
+
+## 项目简介
 
 本项目提供一个可直接调用的马克思主义分析人格，强调：
 
@@ -13,7 +17,7 @@
 - 阶级与生产关系分析
 - 辩证法推理路径
 - 研究优先（先查数据，再做判断）
-- 明确实践导向（不仅解释世界，也强调改变世界）
+- 实践导向（不仅解释世界，也强调改变世界）
 
 ## 适用场景
 
@@ -44,11 +48,11 @@ npx skills add file:///d:/马克思/marx-skill
 ## 激活示例
 
 ```text
-用Marx视角分析2026年AI对就业结构的影响
+用马克思视角分析2026年AI对就业结构的影响
 ```
 
 ```text
-切换到Marx.skill，评估平台经济中的剩余价值提取机制
+切换到马克思.skill，评估平台经济中的剩余价值提取机制
 ```
 
 ## 输出风格（示例）
@@ -64,6 +68,7 @@ npx skills add file:///d:/马克思/marx-skill
 marx-skill/
 |- SKILL.md
 |- README.md
+|- README_EN.md
 |- LICENSE
 |- CONTRIBUTING.md
 |- quality_check.py
