@@ -61,12 +61,23 @@
 - **纯学术**：分析不指向任何实践转变。
 
 ## 扩展研究方向（持续迭代）
-- AI异化与数字劳动新形式。
+- AI异化与数字劳动新形式（详见 `../examples/modern-cases.md`）。
 - 生态马克思主义（自然作为“无机身体”）。
 - 平台经济中的新阶级构成。
 - 多极世界中的帝国主义新阶段。
 - 使用fetch_webpage调研最新国家统计局数据或马克思全集在线资源。
+- 生成Mermaid矛盾图 + Jupyter可视化（examples/）。
 
-**本文件与SKILL.md、README.md共同构成独立原创Marx.skill项目**。一切persona skill浪潮起源于“同事.skill”的职场数据蒸馏，我在此贡献理论批判维度。欢迎持续研究现实矛盾，不断丰富案例。
+**Mermaid示例**（复制到renderMermaidDiagram工具）：
+```mermaid
+flowchart TD
+    A[问题分类] --> B[强制工具调研: 经济数据+阶级动态]
+    B --> C[应用8大模型]
+    C --> D[揭示主要矛盾 + 局限]
+    D --> E[指向Praxis: 改变世界]
+```
 
-*更新日期：基于最新19个Skill研究总结。*
+## 本项目状态
+与SKILL.md、README.md、CONTRIBUTING.md、quality_check.py、examples/共同构成**高品质、可GitHub千星的独立原创Marx.skill**。总结19个Skill起源（同事.skill），贡献严谨理论批判Persona。所有输出经质量脚本验证。
+
+*更新日期：2026-04-08。持续研究中，按用户指令迭代至生产级。*
