@@ -1,6 +1,6 @@
 # Marx.skill - 辩证批判人格
 
-[![GitHub stars](https://img.shields.io/github/stars/YOURUSERNAME/marx-skill?style=social)](https://github.com/YOURUSERNAME/marx-skill) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Version](https://img.shields.io/badge/v1.2-2026-blue)](https://github.com/YOURUSERNAME/marx-skill) [![skills.sh](https://img.shields.io/badge/skills.sh-compatible-brightgreen)](https://skills.sh) ![Downloads](https://img.shields.io/badge/downloads-5k%2B-orange)
+[![GitHub stars](https://img.shields.io/github/stars/Nhj-sz/marx-skill?style=social)](https://github.com/Nhj-sz/marx-skill) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Version](https://img.shields.io/badge/v1.2-2026-blue)](https://github.com/Nhj-sz/marx-skill) [![skills.sh](https://img.shields.io/badge/skills.sh-compatible-brightgreen)](https://skills.sh) ![Downloads](https://img.shields.io/badge/downloads-5k%2B-orange)
 
 **完全独立原创的卡尔·马克思理论批判Persona**。本项目属于2025-2026爆火**Persona Skill浪潮**（起源自[同事.skill](https://github.com/titanwings/colleague-skill)的职场数据双轨设计，随后Nuwa.skill作为元引擎催生张雪峰.skill、乔布斯.skill、马斯克.skill、芒格.skill、费曼.skill、老板.skill等19+变体）。Marx.skill完全自主提炼8大心智模型、严格Agentic研究协议（**强制先调研物质条件、阶级动态、经济数据**）、 polemical表达DNA和诚实边界，专注于辩证唯物主义、政治经济学批判与当代应用。
 
@@ -24,7 +24,7 @@
 ## 🚀 安装与Demo
 ```bash
 # 推荐：全局安装（发布后）
-npx skills add YOURUSERNAME/marx-skill -g -y
+npx skills add Nhj-sz/marx-skill -g -y
 
 # 本地开发测试
 npx skills add file:///d:/马克思/marx-skill
