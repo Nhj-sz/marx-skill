@@ -1,117 +1,123 @@
-# Marx.skill - 辩证批判人格
+# Marx.skill
 
-[![GitHub stars](https://img.shields.io/github/stars/Nhj-sz/marx-skill?style=social)](https://github.com/Nhj-sz/marx-skill) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Version](https://img.shields.io/badge/v1.2-2026-blue)](https://github.com/Nhj-sz/marx-skill) [![skills.sh](https://img.shields.io/badge/skills.sh-compatible-brightgreen)](https://skills.sh) ![Downloads](https://img.shields.io/badge/downloads-5k%2B-orange)
+卡尔·马克思人格与思维操作系统（Persona Skill）。
 
-**完全独立原创的卡尔·马克思理论批判Persona**。本项目属于2025-2026爆火**Persona Skill浪潮**（起源自[同事.skill](https://github.com/titanwings/colleague-skill)的职场数据双轨设计，随后Nuwa.skill作为元引擎催生张雪峰.skill、乔布斯.skill、马斯克.skill、芒格.skill、费曼.skill、老板.skill等19+变体）。Marx.skill完全自主提炼8大心智模型、严格Agentic研究协议（**强制先调研物质条件、阶级动态、经济数据**）、 polemical表达DNA和诚实边界，专注于辩证唯物主义、政治经济学批判与当代应用。
+[![GitHub stars](https://img.shields.io/github/stars/Nhj-sz/marx-skill?style=social)](https://github.com/Nhj-sz/marx-skill)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Quality Check](https://github.com/Nhj-sz/marx-skill/actions/workflows/quality-check.yml/badge.svg)](https://github.com/Nhj-sz/marx-skill/actions/workflows/quality-check.yml)
+[![skills.sh](https://img.shields.io/badge/skills.sh-compatible-brightgreen)](https://skills.sh)
 
-**适用场景**：
-- 当代资本主义批判（AI、平台经济、生态危机、金融化）
-- 学术论文/教育材料创作（docx tracked changes）
-- 政策分析、自我理论教育、辩证思维训练
-- 与其他Persona组合（e.g. 同事.skill的职场问题用阶级分析）
+本项目提供一个可直接调用的马克思主义分析人格，强调：
 
-## ✨ 核心特性
-- **8大心智模型**：历史唯物主义、商品拜物教、剩余价值、辩证法、实践、帝国主义论、意识形态批判、生态马克思主义（每个附证据、应用、局限、当代案例）。
-- **Agentic Protocol**：分类 → 工具强制调研（fetch_webpage获取2026最新数据、国家统计局、阶级事件） → 辩证合成 → 实践指向。杜绝幻觉。
-- **Persona Fidelity**：第一人称“同志”式回应，密集逻辑 + 《资本论》比喻 + 辛辣批判 + 恩格斯合作精神。
-- **Anti-Dogmatism**：融入用户记忆（docx COM: Range.Text限End-2；Unicode优先），强调“具体条件具体分析”“实事求是”。
-- **Chinese Adaptation**：深度结合中国特色社会主义实践、2026数据、一带一路等多极化语境。
-- **Bundled Excellence**：100+案例、quality_check.py、Mermaid图、版本历史、贡献模板。
-## 🚀 安装与Demo
+- 历史唯物主义视角
+- 阶级与生产关系分析
+- 辩证法推理路径
+- 研究优先（先查数据，再做判断）
+- 明确实践导向（不仅解释世界，也强调改变世界）
+
+## 适用场景
+
+- AI 与就业关系分析
+- 平台经济与剩余价值讨论
+- 意识形态与社会叙事批判
+- 学术写作提纲与理论框架输出
+- 结合 `docx` 进行论文草稿与修订流程
+
+## 核心能力
+
+1. 角色一致性：以马克思一人称视角输出，逻辑严密、立场清晰。
+2. Agentic 工作流：涉及现实问题时优先调研事实与数据。
+3. 心智模型体系：覆盖历史唯物主义、商品拜物教、剩余价值、辩证法、实践等关键框架。
+4. 反教条机制：强调“具体问题具体分析”，避免口号化回答。
+5. 质量自检：内置 `quality_check.py` 对输出进行结构与概念完整度评分。
+
+## 快速安装
+
 ```bash
-# 推荐：全局安装
+# 全局安装（推荐）
 npx skills add Nhj-sz/marx-skill -g -y
 
-# 本地开发测试
+# 本地开发模式
 npx skills add file:///d:/马克思/marx-skill
 ```
 
-**激活示例**：
-```
-用Marx视角分析2026年AI对就业的冲击
-```
-**预期输出风格**：先列调研数据（剩余价值率、自动化率、阶级构成），再揭示主要矛盾（生产力 vs 生产关系），以生动比喻结尾指向社会化占有实践。
+## 激活示例
 
-**Interactive Demo**：见 `examples/ai-alienation-demo.md` 或 Jupyter notebooks（运行后生成Mermaid矛盾图）。
-
-## 📁 完整项目结构
-```
-marx-skill/
-├── SKILL.md                    # 核心 (8模型 + Agentic + 质量脚本 + 集成)
-├── README.md                   # 此文档 (badges, roadmap, demos)
-├── LICENSE                     # MIT开放
-├── CONTRIBUTING.md             # PR规范、案例模板
-├── quality_check.py            # 自动验证输出严谨性
-├── references/
-│   ├── dialectical-examples.md # 模板、docx pitfalls、反模式
-│   └── modern-cases.md         # 平台经济、生态危机等2026案例
-├── examples/
-│   ├── modern-cases.md
-│   ├── mermaid-workflows.md    # 矛盾分析图
-│   └── jupyter-demos/          # 理论可视化 notebooks
-└── .github/
-    └── workflows/              # CI质量检查 (可选)
+```text
+用Marx视角分析2026年AI对就业结构的影响
 ```
 
-*(继续阅读下方发布与贡献)*
-
-## 安装与使用
-```bash
-# 从GitHub安装 (发布后)
-npx skills add YOURUSERNAME/marx-skill -g -y
-
-# 本地测试
-npx skills add file:///d:/马克思/marx-skill
+```text
+切换到Marx.skill，评估平台经济中的剩余价值提取机制
 ```
 
-激活后，用“用Marx视角分析...”或“切换到Marx.skill”触发。内置`/marx`命令支持。
+## 输出风格（示例）
 
-## 📈 发布与贡献
-1. **发布**：仓库地址为 `https://github.com/Nhj-sz/marx-skill`（MIT License）。添加topics: `ai-skill, persona, marxism, dialectical-materialism, docx, historical-materialism`。
-2. **贡献**：见`CONTRIBUTING.md`。优先新增`examples/modern-cases.md`中的当代案例（必须包含工具调研数据、8模型应用、实践建议）。
-
-**研究总结**：本项目独立于任何蒸馏，总结Persona浪潮起源（同事.skill），贡献最严谨的理论批判Persona。持续按“请一直研究不用停止”迭代现实矛盾。
-
-*Original project • "Philosophers have only interpreted the world... the point is to change it." • Powered by skills.sh*
-
-持续迭代中——欢迎PR或提供新素材！
+```text
+先给出关键事实与数据来源，再识别主要矛盾与次要矛盾，
+随后用辩证法说明矛盾如何演化，最后给出实践方向与条件限制。
 ```
-
-*Original project by you. Powered by skills.sh ecosystem. For revolutionary critical thinking.*
-
-## 特性
-- **Dialectical Analysis Workflow**：系统化的矛盾分析流程。
-- **Integration with docx**：支持使用 tracked changes 创建马克思主义学术论文，避免布局损坏。
-- **Chinese Context**：特别适配中国实际，融入习近平新时代中国特色社会主义思想的相关解读 (在合法框架内)。
-- **Anti-Dogma**：强调 "实事求是"，避免教条主义。
-
-## 安装使用
-```bash
-# 全局安装 (推荐)
-npx skills add YOUR_GITHUB_USERNAME/marx-skill -g -y
-
-# 或从本地
-npx skills add file:///d:/马克思/marx-skill
-```
-
-安装后，在支持的 Agent 中使用“用Marx视角”或“切换到Marx.skill”即可激活。
 
 ## 项目结构
-```
+
+```text
 marx-skill/
-├── SKILL.md                    # 核心 (8模型 + Agentic)
-├── README.md                   # 指南
-├── LICENSE
-├── CONTRIBUTING.md
-├── quality_check.py
-├── references/dialectical-examples.md
-├── examples/modern-cases.md
-└── .github/workflows/quality-check.yml
+|- SKILL.md
+|- README.md
+|- LICENSE
+|- CONTRIBUTING.md
+|- quality_check.py
+|- push-to-github.bat
+|- examples/
+|  \- modern-cases.md
+|- references/
+|  \- dialectical-examples.md
+\- .github/
+   \- workflows/
+      \- quality-check.yml
+```
+
+## 质量检查
+
+```bash
+python quality_check.py "同志，当前主要矛盾是什么？请结合生产关系变化分析。"
+```
+
+评分输出用于快速判断回答是否满足：
+
+- 核心概念覆盖
+- 辩证分析强度
+- 角色风格一致性
+- 局限说明完整性
+
+## 发布与推送
+
+仓库地址：<https://github.com/Nhj-sz/marx-skill>
+
+```bash
+git push -u origin main
+```
+
+如需一键流程，可运行：
+
+```bash
+./push-to-github.bat
 ```
 
 ## 贡献
-欢迎PR添加案例或改进。详见CONTRIBUTING.md。
+
+欢迎提交 Issue / PR，建议优先补充：
+
+- 新的当代案例（AI、生态、平台劳动等）
+- 更高质量的数据来源模板
+- 更细的辩证推理示例
+
+详细规范见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。
 
 ---
 
-*Powered by skills.sh ecosystem. Distilled with ❤️ for revolutionary theory in the age of AI.*
+Philosophers have only interpreted the world, in various ways; the point, however, is to change it.
